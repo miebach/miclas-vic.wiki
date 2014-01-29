@@ -5,4 +5,6 @@ Wird nach dem Bearbeiten und Speichern eines neu angelegten Datensatzes ausgelö
 
 ### Vor SQL-Update
 Hier kann der aktuelle Modus mit `m_lFunction` ausgelesen werden. Siehe https://github.com/miebach/miclas-vic/wiki/Variablen,-Funktionen,-SetField
-### Nach SQL-Updates
+
+### Nach SQL-Update
+Hier kann der aktuelle Modus mit `m_lFunction` ausgelesen werden. Siehe https://github.com/miebach/miclas-vic/wiki/Variablen,-Funktionen,-SetField
