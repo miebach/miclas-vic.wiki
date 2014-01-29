@@ -1,0 +1,40 @@
+Datentypen werden erst zur Laufzeit geprüft.
+
+# Einfache Datentypen
+
+##  integer
+
+Funktionen verlangen oft integer Parameter. 32 Bit.
+
+## boolean
+
+1 oder 0 (entspricht true, false)
+
+## double 
+
+Reelle Zahlen, Dezimalpunkt verwenden, E-Schreibweise möglich: .1234e+2
+
+## string
+
+Begrenzt durch DOPPELTE Anführungszeichen --> "
+Länge beliebig.
+
+# Zusammengesetzte Datentypen
+
+# set
+
+Ist eigentlich eine Liste. Wird mit der set Funktion erzeugt:
+
+set1 := set(5, 7, 9);
+
+Ein set kann auch anstell mehrerer Parameter übergeben werden:
+
+result1 := avr(set1); //entspricht result1 := avr(5, 7, 9);
+
+Die Funktionen multilistbox und multilistboxindex geben einen set zurück. Siehe https://github.com/miebach/miclas-vic/wiki/Messagebox-und-Listbox
+
+
+
+
+
+
