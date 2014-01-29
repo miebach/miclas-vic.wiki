@@ -21,7 +21,7 @@ Länge beliebig.
 
 # Zusammengesetzte Datentypen
 
-# set
+## set
 
 Ist eigentlich eine Liste. Wird mit der set Funktion erzeugt:
 
@@ -32,6 +32,12 @@ Ein set kann auch anstell mehrerer Parameter übergeben werden:
 result1 := avr(set1); //entspricht result1 := avr(5, 7, 9);
 
 Die Funktionen multilistbox und multilistboxindex geben einen set zurück. Siehe https://github.com/miebach/miclas-vic/wiki/Messagebox-und-Listbox
+
+## array
+
+Die Funktionen listbox, multilistbox, etc akzeptieren ein Array mit den Auswahlmöglichkeiten als Parameter, Siehe https://github.com/miebach/miclas-vic/wiki/Messagebox-und-Listbox
+
+a1 :=Array("First", "Second");
 
 
 
