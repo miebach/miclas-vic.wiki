@@ -1,3 +1,5 @@
+# Variablen
+
 Allgemein auslesbare Variablen:
 
 * m_Benutzernummer `integer`
@@ -11,3 +13,14 @@ Hier kann der aktuelle Modus ausgelesen werden.
 3 -> Kopieren
 9 -> Neu
 </pre>
+
+# Funktionen
+
+### format()
+
+Formatierung, entsprechend wie in `C`. Beispiel:
+
+    format("%i",m_Benutzernummer)
+
+
+
