@@ -34,7 +34,7 @@ Ist eigentlich eine Liste. Wird mit der set Funktion erzeugt:
 
 set1 := set(5, 7, 9);
 
-Ein set kann auch anstell mehrerer Parameter übergeben werden:
+Ein set kann auch anstelle mehrerer Parameter übergeben werden:
 
 result1 := avr(set1); //entspricht result1 := avr(5, 7, 9);
 
