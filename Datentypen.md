@@ -16,8 +16,15 @@ Reelle Zahlen, Dezimalpunkt verwenden, E-Schreibweise möglich: .1234e+2
 
 ## string
 
-Begrenzt durch DOPPELTE Anführungszeichen --> "
-Länge beliebig.
+- Länge beliebig
+- Begrenzt durch DOPPELTE Anführungszeichen `"`
+- Verkettung durch `+` 
+- Beispiel:
+<pre>
+v_SQL := "UPDATE Adresse SET KZAdresstyp = '" + kz + "' ";
+v_SQL := v_SQL + "WHERE InterneAdressnummer = ";
+v_SQL := v_SQL + format("%i",m_InterneAdressnummer);
+</pre>
 
 # Zusammengesetzte Datentypen
 
