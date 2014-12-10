@@ -2,7 +2,7 @@
 
 Allgemein auslesbare Variablen:
 
-* m_Benutzernummer `integer`
+* m_Benutzernummer `integer` (Gruppe läßt sich scheinbar nicht auslesen?)
 * m_strBenutzername `string`
 * m_bSuperuserJN `boolean` (0 oder 1)
 * m_lFunction `integer`
