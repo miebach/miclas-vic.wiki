@@ -6,6 +6,14 @@
       MsgBox("OK");
     endif;
 
+## UND
+
+  if (wahl > 2) & (wahl < 4) then
+
+## ODER
+
+  if (wahl > 2) | (wahl < 4) then
+
 ## repeat
 
     repeat
