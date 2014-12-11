@@ -198,3 +198,17 @@ Gibt eine Kopie des String s wieder, der jedoch alle Zeichen in Kleinbuchstaben 
     find( sub: String, s: String [, pos: Integer ]: String, sub: String [, pos: Integer ] ) : Integer
 
 Falls sub in s enthalten ist, wird die Position des ersten Auftretens von sub nach der Stelle pos ausgegeben. Ansonsten ist das Ergebnis 0. Wird pos nicht mit angegeben, so wird vom Anfang von s gesucht. Groß- und Kleinschreibung werden dabei beachtet.
+
+## Funktionen, um einen Fehler zu erzeugen
+
+### variantinternerror
+
+    variantinternerror( ierror: Integer, msg: String ) : nichts: Integer, msg: String ) : nichts
+
+Erzeugt einen Fehler mit der Nummer ierror und der zusätzlichen Meldung msg. Die Programmausführung wird komplett abgebrochen und ein Hinweisfenster erscheint.
+
+### error
+
+    error( ierror: Integer, msg: String ) : beliebig: Integer, msg: String ) : beliebig
+
+Standardmäßig wie variantinternerror, mit dem Unterschied, daß diese Funktion überschrieben werden kann. Somit kann eine Fehlerbehandlung durchgeführt werden. Alle MiCLAS.-implementierten Funktionen rufen bei einem Auftreten eines Fehlers oder bei einer Abbruch während einer Eingabe diese Funktion auf.
