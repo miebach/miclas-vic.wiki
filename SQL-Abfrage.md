@@ -9,6 +9,12 @@
     ExecuteSQL(v_SQL);
 
 
+
+### Beispiel: Zaehlen mit GetCount
+
+    cond := format("InterneVorgangsnummer = %i", m_InterneVorgangsnummer); 
+    v_Count :== GetCount("Position", cond); //Zaehlen der Eintraege in cis.Position mit der SQL WHERE Bedingung aus `cond`
+
 ## Tabellen und Feldnamen 
 
 ### Benutzer
