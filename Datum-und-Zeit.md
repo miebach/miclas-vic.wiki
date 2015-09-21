@@ -1,3 +1,9 @@
+### Datum aus der Datenbank
+
+Ein mit SelectTop1 aus der Datenbank gelesenes Datumsfeld kann sofort als String weiter verarbetiet werden, es ist keine Umanldung mehr notwendig:
+
+    AchVerfallsdatum := selecttop1("ArtikelCharge", "AchVerfallsdatum", w_ac, "");
+    line := " Verfallsdatum: " + AchVerfallsdatum;
 
 ### Datums- und Zeit-Funktionen
 
