@@ -38,7 +38,7 @@ Alternative Schreibweise:
 
     set1 := {5, 7, 9}; 
 
-Auf die Elemente eines set mit `subst` zugreifen:
+Auf die Elemente eines set mit `subst` zugreifen. Achtung, das erste Element hat den Index 1 (und nicht 0):
 
     Anz := count(set1); 
     for ind := 1 to Anz
