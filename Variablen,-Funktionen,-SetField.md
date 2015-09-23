@@ -27,6 +27,12 @@ siehe https://github.com/miebach/miclas-vic/wiki/Eigene-Funktionen
 Ergibt den positiven Betrag von x.
 
 
+### round
+
+    round( x: Double) : Integer
+
+Rundet auf oder ab zur naechsten ganzen Zahl.
+
 ### sqr
 
     sqr( x: Double [, y: Double ] : Double [, y: Double ] ) : Double
