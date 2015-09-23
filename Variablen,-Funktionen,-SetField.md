@@ -14,7 +14,11 @@ Hier kann der aktuelle Modus ausgelesen werden.
 9 -> Neu
 </pre>
 
-# Funktionen
+# Selbst deklarierte Funktionen
+
+siehe https://github.com/miebach/miclas-vic/wiki/Eigene-Funktionen
+
+# Eingebaute Funktionen
 
 ### abs
 
