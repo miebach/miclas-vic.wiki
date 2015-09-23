@@ -60,7 +60,7 @@ Erzeugen eines Array:
 
     a1 := Array("First", "Second");
 
-Arrays koennen, geschachtelt werden:
+Arrays koennen geschachtelt werden:
 
     a2 := Array(a1, 29. 30);
 
