@@ -10,6 +10,6 @@ Am besten im Kopf des Triggers. Grundgeruest:
 
 Rekursion ist moeglich. 
 
-Kompletten Trigger beenden aus einer Funktion heraus:
+Programm stoppen aus einer Funktion heraus, fuehrt zum sofortigen Ende des MiCLAS.exe Prozesses:
 
     abort [wert]; // wert kann angegeben werden
