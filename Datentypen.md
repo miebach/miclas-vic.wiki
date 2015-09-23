@@ -32,11 +32,25 @@ v_SQL := v_SQL + format("%i",m_InterneAdressnummer);
 
 Ist eigentlich eine Liste. Wird mit der set Funktion erzeugt:
 
-set1 := set(5, 7, 9);
+    set1 := set(5, 7, 9);
 
-Ein set kann auch anstelle mehrerer Parameter übergeben werden:
+Alternative Schreibweise:
 
-result1 := avr(set1); //entspricht result1 := avr(5, 7, 9);
+    set1 := {5, 7, 9}; 
+
+Auf die Elemente eines set mit `subst` zugreifen:
+
+    Anz := count(set1); 
+    for ind := 1 to Anz
+       Element := subst(ind, set1);  
+       messagebox(Element);
+    next
+
+Ein `set` kann nicht Bestandteil eines anderen `set` sein. 
+
+Ein `set` kann auch anstelle mehrerer Parameter übergeben werden:
+
+    result1 := avr(set1); //entspricht result1 := avr(5, 7, 9);
 
 Die Funktionen multilistbox und multilistboxindex geben einen set zurück. Siehe https://github.com/miebach/miclas-vic/wiki/Messagebox-und-Listbox
 
@@ -44,9 +58,11 @@ Die Funktionen multilistbox und multilistboxindex geben einen set zurück. Siehe
 
 Die Funktionen listbox, multilistbox, etc akzeptieren ein Array mit den Auswahlmöglichkeiten als Parameter, Siehe https://github.com/miebach/miclas-vic/wiki/Messagebox-und-Listbox
 
-a1 :=Array("First", "Second");
+    a1 := Array("First", "Second");
 
+Laenge des Arrays ermitteln:
 
+    laenge := count(a1);
 
 
 
