@@ -1,3 +1,7 @@
+## Trigger Abbruchbedingung
+
+    return false;
+
 ## if
 
     if (wahl > 2) then
