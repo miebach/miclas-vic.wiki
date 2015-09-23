@@ -54,16 +54,27 @@ Ein `set` kann auch anstelle mehrerer Parameter übergeben werden:
 
 Die Funktionen multilistbox und multilistboxindex geben einen set zurück. Siehe https://github.com/miebach/miclas-vic/wiki/Messagebox-und-Listbox
 
-## array
+## Array
 
-Die Funktionen listbox, multilistbox, etc akzeptieren ein Array mit den Auswahlmöglichkeiten als Parameter, Siehe https://github.com/miebach/miclas-vic/wiki/Messagebox-und-Listbox
+Erzeugen eines Array:
 
     a1 := Array("First", "Second");
+
+Arrays koennen, geschachtelt werden:
+
+    a2 := Array(a1, 29. 30);
+
+Auf die Elemente eines Array mit `subst` zugreifen. Achtung, das erste Element hat den Index 1 (und nicht 0):
+
+    Anz := count(a1); 
+    for ind := 1 to Anz
+       Element := subst(ind, a1);  
+       messagebox(Element);
+    next
 
 Laenge des Arrays ermitteln:
 
     laenge := count(a1);
 
-
-
+Die Funktionen listbox, multilistbox, etc akzeptieren ein Array mit den Auswahlmöglichkeiten als Parameter, Siehe https://github.com/miebach/miclas-vic/wiki/Messagebox-und-Listbox
 
