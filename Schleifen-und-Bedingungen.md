@@ -10,13 +10,22 @@
       MsgBox("OK");
     endif;
 
-## UND
+## NOT `-`
+
+    if (-(wahl > 2)) then
+
+## UND `&`
 
     if (wahl > 2) & (wahl < 4) then
 
-## ODER
+## ODER `|`
 
     if (wahl > 2) | (wahl < 4) then
+
+## EXCLUSIV ODER `&|`
+
+    if (a = 2) &| (b = 4) then
+
 
 ## repeat
 
