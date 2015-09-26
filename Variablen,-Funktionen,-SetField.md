@@ -110,9 +110,21 @@ Gibt die Länge von s aus.
 
 ### mid
 
-    mid( s: String, pos: Integer [, size: Integer ] : String, pos: Integer [, size: Integer ] ) : String
+    mid( s: String, pos: Integer [, size: Integer ]) : String
 
 Es werden size-viele Zeichen ab der Position pos aus dem String s kopiert. Wird size nicht angegeben, so wird der von pos rechts stehende Teilstring übergeben.
+
+Falls die `mid` Funktion nicht verfuegbar ist, kann diese einfache Ersatz-Funktion verwendet werden:
+
+    function substring(s, start, len)
+      // Position fuer start ist 1-basiert.
+      llen := start + len - 1;
+      sl := left(s, llen);
+      sr := right(sl, len);
+      return sr;
+    end;
+
+    MessageBox(substring("abcdefg", 2, 4)); // Ergebnis ist "bcde" 
 
 ### left
 
