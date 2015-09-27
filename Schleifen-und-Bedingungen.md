@@ -53,3 +53,6 @@ Schleife abbrechen, weiter mit der danach folgenden Anweisung:
     
     break
 
+### `for ... next` Schleife ueber Elemente des Datentyps `set`
+
+https://github.com/miebach/miclas-vic/wiki/Datentypen#set
