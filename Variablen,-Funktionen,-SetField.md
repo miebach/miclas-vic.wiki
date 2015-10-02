@@ -102,6 +102,8 @@ Wandelt, falls möglich, einen String in einen numerischen oder boole'schen Wert
 
 Wandelt x in einen String um. Die Größe des Strings kann mit size angegeben werden, wobei eventuell der Ergebnisstring rechts mit Leerzeichen ausgefüllt wird.
 
+Alternativ kann `format` verwendet werden.
+
 ### len
 
     len( s: String ) : Integer
