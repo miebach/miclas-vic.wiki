@@ -41,7 +41,7 @@ Erzeugt einen Dialog mit dem Hinweistext msg, der den Anwender auffordert ein We
 
     ?b( msg:String [, def:Bool] ) : Bool
 
-Erzeugt einen Dialog mit dem Hinweistext msg, der den Anwender auffordert ein Wert vom Typ Bool einzugeben.
+Erzeugt einen Dialog mit dem Hinweistext msg, der den Anwender auffordert ein Wert vom Typ Bool einzugeben. Achtung, es wurde berichtet, dass ggfs bei der Eingabe von 'Nein' der ganze Trigger abbrechen kann.
 
 ### Eingabe Typ `String`
 
