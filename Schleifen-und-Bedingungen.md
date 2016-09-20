@@ -20,6 +20,8 @@
 
 ## ODER `|`
 
+Achtung, einfaches `|` (und nicht etwa doppelt)
+
     if (wahl > 2) | (wahl < 4) then
 
 ## EXCLUSIV ODER `&|`
