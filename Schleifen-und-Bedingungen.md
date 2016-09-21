@@ -6,11 +6,11 @@
 
 Richtig:
 
-    if (wahl > 2) && (x <5) then
+if (wahl > 2) && (x <5) then
 
 Falsch: 
 
-    ~~if ((wahl > 2) && (x <5)) then~~
+~~if ((wahl > 2) && (x <5)) then~~
 
 ## if
 
