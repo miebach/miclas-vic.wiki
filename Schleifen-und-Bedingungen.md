@@ -2,6 +2,16 @@
 
     return false;
 
+## Mehrer Bedingungen dürfen nicht umklammert werden:
+
+Richtig:
+
+    if (wahl > 2) && (x <5) then
+
+Falsch: 
+
+    --if ((wahl > 2) && (x <5)) then--
+
 ## if
 
     if (wahl > 2) then
