@@ -10,7 +10,7 @@ Richtig:
 
 Falsch: 
 
-    --if ((wahl > 2) && (x <5)) then--
+    ~~if ((wahl > 2) && (x <5)) then~~
 
 ## if
 
