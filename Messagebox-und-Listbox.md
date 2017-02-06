@@ -89,9 +89,9 @@ Wie ´multilistbox´, jedoch wird ein Set vom jeweiligen Index übergeben.
 
     multilistboxindex( msg:String, {Item(1):beliebig, ..., Item(n)}, [sort:Bool,] ) : Set
 
-### GridSelect
+### SelectGrid
 
-GridSelect kann in allen Triggerarten und Varianten verwendet werden.
+SelectGrid kann in allen Triggerarten und Varianten verwendet werden.
 
     SelectGrid(Dialogüberschrift, Listenname, Filter, Sortierung, Feldname, Vorbelegung [,Fenstername, Joinbefehl]);
 
@@ -100,6 +100,4 @@ Beispiel:
     v_Auswahl := "ROLL";
     v_Auswahl := SelectGrid( "Auswahl Warengruppe", "WarengruppeListe", "WgrLagerfaehig = 1", "KZWarengruppe", "KZWarengruppe", v_Auswahl);
 
-Mit diesem Beispiel kann man z.B. eine Liste aller Lagerfähigen Warengruppen anzeigen die als
-Vorauswahl auf den Datensatz der Warengruppe „ROLL“ steht. Als rückgabewert wird dann die
-ausgewählte Warengruppe zurückgegeben. 
+Mit diesem Beispiel kann man eine Liste aller lagerfähigen Warengruppen anzeigen die als Vorauswahl auf den Datensatz der Warengruppe "ROLL" steht. Als Rückgabewert wird dann die ausgewählte Warengruppe zurückgegeben. 
