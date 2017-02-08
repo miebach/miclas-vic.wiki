@@ -2,11 +2,17 @@
 
     return false;
 
+## Programm stoppen 
+
+Führt zum sofortigen Ende des MiCLAS.exe Prozesses:
+
+    abort [wert]; // wert kann angegeben werden
+
 ## Mehrer Bedingungen dürfen nicht umklammert werden:
 
 Richtig:
 
-if (wahl > 2) && (x <5) then
+    if (wahl > 2) && (x <5) then
 
 Falsch: 
 
