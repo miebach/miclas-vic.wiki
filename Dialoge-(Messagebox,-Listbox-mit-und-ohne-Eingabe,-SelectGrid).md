@@ -41,7 +41,9 @@ Erzeugt einen Dialog mit dem Hinweistext msg, der den Anwender auffordert ein We
 
     ?b( msg:String [, def:Bool] ) : Bool
 
-Erzeugt einen Dialog mit dem Hinweistext msg, der den Anwender auffordert ein Wert vom Typ Bool einzugeben. Achtung, es wurde berichtet, dass ggfs bei der Eingabe von 'Nein' der ganze Trigger abbrechen kann.
+Erzeugt einen Dialog mit dem Hinweistext msg, der den Anwender auffordert ein Wert vom Typ Bool einzugeben. 
+
+Achtung, es wurde berichtet, dass ggfs bei der Eingabe von 'Nein' der ganze Trigger abbrechen kann. Zudem kann es zu unvorhergesehenen Ergebnissen kommen, wenn der Benutzer das Kreuz in dem Dialog klickt, anstatt eine Auswahl Ja oder Nein zu treffen. Daher kann es Sinnvoll sein, stattdessen den Eingabe Typ `listboxindex` mit 2 Alternativen zu verwenden. Siehe das Beispiel dort weiter unten.
 
 ### Eingabe Typ `String`
 
@@ -76,6 +78,16 @@ Die Einträge können auch alternativ als Array übergeben werden:
     listboxindex( msg:String, {Item(1):beliebig, ..., Item(n)}, [sort:Bool,] ) : Integer
 
 Wie `listbox`, gibt aber den 0-basierten Index des Eintrags zurück (0, 1, 2, ). Der Index entspricht der Reihenfolge im Funktionsaufruf, nicht der ggfs umsortierten Reihenfolge im Popup.
+
+    wahl := listboxindex("Bitte Zahlungseingang beachten, Zahlungsbedingung ist VORAUS.", {"Druck abbrechen", "Trotzdem drucken"}, 0 );
+      /* MessageBox(wahl); */
+      if (wahl <> 1) then
+        MessageBox("Druck wird abgebrochen.");
+        return false; /* Trigger abbrechen */
+      endif;
+      /* MessageBox("Es wird gedruckt ..."); */
+
+Die Bedingung `<> 1` im obigen Beispiel wurde so gewählt, daß auch wenn der Benutzer das Kreuz klickt, der Druck fortgesetzt wird.
 
 ### multilistbox
 
