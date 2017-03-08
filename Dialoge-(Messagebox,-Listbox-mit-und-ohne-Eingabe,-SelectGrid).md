@@ -79,15 +79,17 @@ Die Einträge können auch alternativ als Array übergeben werden:
 
 Wie `listbox`, gibt aber den 0-basierten Index des Eintrags zurück (0, 1, 2, ). Der Index entspricht der Reihenfolge im Funktionsaufruf, nicht der ggfs umsortierten Reihenfolge im Popup.
 
-    wahl := listboxindex("Bitte Zahlungseingang beachten, Zahlungsbedingung ist VORAUS.", {"Druck abbrechen", "Trotzdem drucken"}, 0 );
-      /* MessageBox(wahl); */
-      if (wahl <> 1) then
-        MessageBox("Druck wird abgebrochen.");
-        return false; /* Trigger abbrechen */
-      endif;
-      /* MessageBox("Es wird gedruckt ..."); */
+    wahl := listboxindex("Die Rechnung wurde bereits gedruckt", {"Druck abbrechen", "Trotzdem drucken"}, 0 );
+    /* MessageBox(wahl); */
+    
+    if (wahl <> 1) then
+      MessageBox("Druck wird abgebrochen.");
+      return false; /* Trigger abbrechen */
+    endif;
+    
+    /* MessageBox("Es wird gedruckt ..."); */
 
-Die Bedingung `<> 1` im obigen Beispiel wurde so gewählt, daß auch wenn der Benutzer das Kreuz klickt, der Druck fortgesetzt wird.
+Die Bedingung `wahl <> 1` im obigen Beispiel wurde so gewählt, daß auch wenn der Benutzer das Kreuz klickt, der Druck fortgesetzt wird.
 
 ### multilistbox
 
