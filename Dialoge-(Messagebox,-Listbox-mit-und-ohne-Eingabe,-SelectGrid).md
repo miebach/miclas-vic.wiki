@@ -43,7 +43,7 @@ Erzeugt einen Dialog mit dem Hinweistext msg, der den Anwender auffordert ein We
 
 Erzeugt einen Dialog mit dem Hinweistext msg, der den Anwender auffordert ein Wert vom Typ Bool einzugeben. 
 
-Achtung, es wurde berichtet, dass ggfs bei der Eingabe von 'Nein' der ganze Trigger abbrechen kann. Zudem kann es zu unvorhergesehenen Ergebnissen kommen, wenn der Benutzer das Kreuz in dem Dialog klickt, anstatt eine Auswahl Ja oder Nein zu treffen. Daher kann es Sinnvoll sein, stattdessen den Eingabe Typ `listboxindex` mit 2 Alternativen zu verwenden. Siehe das Beispiel dort weiter unten.
+Achtung: Es wurde berichtet, dass ggfs. bei der Eingabe von `Nein` der ganze Trigger abbrechen kann. Zudem kann es zu unvorhergesehenen Ergebnissen kommen, wenn der Benutzer das Kreuz in dem Dialog klickt, anstatt eine Auswahl `Ja` oder `Nein` zu treffen. Daher kann es sinnvoll sein, stattdessen den Eingabe Typ `listboxindex` mit 2 Alternativen zu verwenden. Siehe das Beispiel bei `listboxindex` weiter unten.
 
 ### Eingabe Typ `String`
 
@@ -77,9 +77,9 @@ Die Einträge können auch alternativ als Array übergeben werden:
 
     listboxindex( msg:String, {Item(1):beliebig, ..., Item(n)}, [sort:Bool,] ) : Integer
 
-Wie `listbox`, gibt aber den 0-basierten Index des Eintrags zurück (0, 1, 2, ). Der Index entspricht der Reihenfolge im Funktionsaufruf, nicht der ggfs umsortierten Reihenfolge im Popup.
+Wie `listbox`, gibt aber den 0-basierten Index des Eintrags zurück (0, 1, 2, ). Der Index entspricht der Reihenfolge im Funktionsaufruf, nicht der ggfs. umsortierten Reihenfolge im Popup.
 
-    wahl := listboxindex("Die Rechnung wurde bereits gedruckt", {"Druck abbrechen", "Trotzdem drucken"}, 0 );
+    wahl := listboxindex("Rechnung wurde bereits gedruckt", {"Druck abbrechen", "Trotzdem drucken"}, 0 );
     /* MessageBox(wahl); */
     
     if (wahl <> 1) then
