@@ -221,6 +221,8 @@ Gibt eine Kopie des String s wieder, der jedoch alle Zeichen in Kleinbuchstaben 
 
     find( sub: String, s: String [, pos: Integer ] ) : Integer
 
+Der 3. Parameter `pos` ist nicht in allen Versionen verfügbar.
+
 Falls sub in s enthalten ist, wird die Position des ersten Auftretens von sub nach der Stelle pos ausgegeben. Ansonsten ist das Ergebnis 0. Wird pos nicht mit angegeben, so wird vom Anfang von s gesucht. Groß- und Kleinschreibung werden dabei beachtet.
 
 ## Funktionen, um einen Fehler zu erzeugen
