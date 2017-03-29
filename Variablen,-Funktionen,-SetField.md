@@ -232,6 +232,15 @@ Der 3. Parameter `pos` ist nicht in allen Versionen verfügbar.
 
 Falls sub in s enthalten ist, wird die Position des ersten Auftretens von sub nach der Stelle pos ausgegeben. Ansonsten ist das Ergebnis 0. Wird pos nicht mit angegeben, so wird vom Anfang von s gesucht. Groß- und Kleinschreibung werden dabei beachtet.
 
+
+### setField
+
+Es kann in einem Trigger ein Feld in dem aktuellen Datensatz beschrieben werden. Es sind nicht alle Felder beschreibbar. ZB. ist in der Adressbearbeitung `AdrFirmenbezeichnung1` oder `AdrTelefon` mit setField beschreibbar, aber nicht `AdrEMail`. Beispiel:
+
+    SetField("AdrFirmenbezeichnung1",eingabe); 
+
+Siehe `mit SetField beschreibbare Felder` in der Hilfe
+
 ## Funktionen, um einen Fehler zu erzeugen
 
 ### variantinternerror
