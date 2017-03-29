@@ -26,6 +26,9 @@ v_SQL := v_SQL + "WHERE InterneAdressnummer = ";
 v_SQL := v_SQL + format("%i",m_InterneAdressnummer);
 </pre>
 
+Um einen Zeilenumbruch in einem String einzufügen, zB für die Anzeige in einer messsagebox, reicht "\n". Um einen Zeilenumbruch in einer Benutzereingabe zu finden kann es nötig sein, mit "\r\n" zu vergleichen.
+
+
 # Zusammengesetzte Datentypen
 
 ## set
