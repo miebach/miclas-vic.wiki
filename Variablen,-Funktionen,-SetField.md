@@ -96,6 +96,13 @@ Berechnet den Durchschnitt der Zahlen x1... xn.
 
 Wandelt, falls möglich, einen String in einen numerischen oder boole'schen Wert um. Enthält der String keinen verwendbaren Inhalt, ist das Ergebnis Integer 0.
 
+
+### char
+
+Erzeugt einen String der aus dem Zeichen mit dem übergebenen Zeichencode besteht. Beispiel:
+
+    s := char(34) + "Adresse" + chr(34);
+
 ### str
 
     str( x: beliebig [, size: Integer ] ): String
