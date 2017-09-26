@@ -8,7 +8,7 @@ Führt zum sofortigen Ende des MiCLAS.exe Prozesses:
 
     abort [wert]; // wert kann angegeben werden
 
-## Mehrer Bedingungen dürfen nicht umklammert werden:
+## Mehrere Bedingungen dürfen nicht umklammert werden:
 
 Richtig:
 
