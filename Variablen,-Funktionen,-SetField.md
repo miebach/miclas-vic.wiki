@@ -237,9 +237,13 @@ Falls sub in s enthalten ist, wird die Position des ersten Auftretens von sub na
 
 Es kann in einem Trigger ein Feld in dem aktuellen Datensatz beschrieben werden. Es sind nicht alle Felder beschreibbar. ZB. ist in der Adressbearbeitung `AdrFirmenbezeichnung1` oder `AdrTelefon` mit setField beschreibbar, aber nicht `AdrEMail`. Beispiel:
 
-    SetField("AdrFirmenbezeichnung1",eingabe); 
+    SetField("AdrFirmenbezeichnung1",eingabe [,InterneDatensatznummer]); 
 
 Siehe `mit SetField beschreibbare Felder` in der Hilfe
+
+Der 3. Parameter 'InterneDatensatznummer' muss weggelassen werden, wenn der 'Ändern-Modus' aktiviert ist.
+
+Wenn die entsprechende Tabelle nicht im Ändern-Modus ist (z.B. bei Neuanlage), oder wenn die Funktion aus einer Variante aufgerufen wird, kann hier je nach Tabelle zB. m_InterneAdressnummer, m_InterneArtikelnummer, m_InterneVorgangsnummer oder m_InternePositionsnummer verwendet werden.
 
 ## Funktionen, um einen Fehler zu erzeugen
 
